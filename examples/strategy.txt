@@ -1,0 +1,6 @@
+Buy when close crosses above 3-bar SMA.
+Sell when close crosses below 3-bar SMA.
+Stop loss at 4%.
+Take profit at 5%.
+Risk 1% of equity per trade.
+Cap each position at 20% of equity.
